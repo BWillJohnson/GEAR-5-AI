@@ -1,0 +1,20 @@
+ GOAL:
+
+
+====================================
+          GEAR 5 AI
+     PERSONAL AI ASSISTANT
+====================================
+
+[ SYSTEM ] AI Engine: Connected
+[ SYSTEM ] Security Module: Ready
+
+GEAR 5 AI: Hello! How can I help you?
+
+YOU: Explain what a Linux firewall does.
+
+GEAR 5 AI: A Linux firewall monitors and
+controls incoming and outgoing network
+traffic based on security rules.
+
+YOU:
