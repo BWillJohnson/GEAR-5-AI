@@ -1,28 +1,49 @@
 # =====================================
 # GEAR 5 AI
-# Personal AI Assistant
+# Main Application
 # =====================================
+
+from src.core.gear5 import Gear5Assistant
+from src.core.audit_logger import log_event
+
 
 def start_assistant():
 
-    print("=" * 40)
-    print("          GEAR 5 AI")
-    print("     PERSONAL AI ASSISTANT")
-    print("=" * 40)
+    assistant = Gear5Assistant()
 
-    print("\nGEAR 5 AI: System initialized.")
-    print("GEAR 5 AI: Awaiting instructions.")
+    assistant.start()
+    log_event("SYSTEM STARTED")
 
-    while True:
+    while assistant.running:
 
-        user_input = input("\nYOU: ")
+        try:
+            user_input = input("\nYOU: ").strip()
 
-        if user_input.lower() == "exit":
-            print("GEAR 5 AI: Shutting down. Goodbye!")
+            if not user_input:
+                continue
+
+            log_event(f"USER INPUT: {user_input}")
+
+            if user_input.lower() == "exit":
+                log_event("SYSTEM SHUTDOWN REQUESTED")
+                assistant.shutdown()
+                log_event("SYSTEM STOPPED")
+                break
+
+            response = assistant.process_input(user_input)
+
+            print(f"\n{assistant.name}: {response}")
+
+            log_event(f"ASSISTANT RESPONSE: {response}")
+
+        except KeyboardInterrupt:
+            print("\n")
+            log_event("SYSTEM INTERRUPTED BY USER")
+            assistant.shutdown()
+            log_event("SYSTEM STOPPED")
             break
-
-        print(f"GEAR 5 AI: You said: {user_input}")
 
 
 if __name__ == "__main__":
     start_assistant()
+
