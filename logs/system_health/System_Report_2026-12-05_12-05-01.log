@@ -1,0 +1,174 @@
+[32m
+███████╗██╗   ██╗███████╗████████╗███████╗███╗   ███╗
+██╔════╝╚██╗ ██╔╝██╔════╝╚══██╔══╝██╔════╝████╗ ████║
+███████╗ ╚████╔╝ ███████╗   ██║   █████╗  ██╔████╔██║
+╚════██║  ╚██╔╝  ╚════██║   ██║   ██╔══╝  ██║╚██╔╝██║
+███████║   ██║   ███████║   ██║   ███████╗██║ ╚═╝ ██║
+╚══════╝   ╚═╝   ╚══════╝   ╚═╝   ╚══════╝╚═╝     ╚═╝
+
+         Debian System Health & Security Monitor
+==============================================================
+ User      : gear5_dev
+ Hostname  : penguin
+ IP        : 100.115.92.206
+ Date      : Sat Dec  5 12:05:01 PM EST 2026
+ Directory : /home/gear5_dev
+==============================================================
+[0m
+
+════════════════════════════════════════════
+        SYSTEM INFORMATION
+════════════════════════════════════════════
+
+CPU_INFO
+---------
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           48 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  2
+On-line CPU(s) list:                     0,1
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD A6-9220C RADEON R5, 5 COMPUTE CORES 2C+3G
+CPU family:                              21
+Model:                                   112
+Thread(s) per core:                      1
+Core(s) per socket:                      2
+Socket(s):                               1
+Stepping:                                0
+BogoMIPS:                                3593.25
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw xop fma4 tbm perfctr_core ssbd ibpb vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 xsaveopt virt_ssbd arat npt nrip_save arch_capabilities
+Virtualization:                          AMD-V
+Hypervisor vendor:                       KVM
+Virtualization type:                     full
+L1d cache:                               64 KiB (2 instances)
+L1i cache:                               128 KiB (2 instances)
+L2 cache:                                2 MiB (2 instances)
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Mitigation; untrained return thunk; SMT disabled
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; STIBP disabled; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
+
+MEMORY
+------
+               total        used        free      shared  buff/cache   available
+Mem:           2.7Gi        90Mi       2.4Gi       168Ki       275Mi       2.7Gi
+Swap:             0B          0B          0B
+
+Utilized_Disk_Space
+-------------------
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vdc        6.0G  2.5G  3.3G  43% /
+none            492K  4.0K  488K   1% /dev
+/dev/vdc        6.0G  2.5G  3.3G  43% /dev/kvm
+tmpfs           100K     0  100K   0% /dev/lxd
+run             1.4G   24K  1.4G   1% /dev/.cros_milestone
+9p              1.9G  1.7M  1.9G   1% /mnt/chromeos
+tmpfs           1.4G     0  1.4G   0% /mnt/external
+/dev/vdb         75M   74M     0 100% /opt/google/cros-containers
+fonts           2.6G  2.3G  313M  88% /usr/share/fonts/chromeos
+tmpfs           100K     0  100K   0% /dev/.lxd-mounts
+devtmpfs        1.4G     0  1.4G   0% /dev/tty
+tmpfs           1.4G     0  1.4G   0% /dev/shm
+tmpfs           562M  124K  562M   1% /run
+tmpfs           5.0M     0  5.0M   0% /run/lock
+tmpfs           4.0M     0  4.0M   0% /sys/fs/cgroup
+tmpfs           281M   20K  281M   1% /run/user/1000
+
+SYS_UPTIME
+----------
+ 12:05:01 up 15:30,  0 user,  load average: 0.14, 0.06, 0.02
+
+NETWORK_STATUS
+--------------
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host 
+       valid_lft forever preferred_lft forever
+5: eth0@if6: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    link/ether 00:16:3e:27:ef:15 brd ff:ff:ff:ff:ff:ff link-netnsid 0
+    inet 100.115.92.206/28 brd 100.115.92.207 scope global eth0
+       valid_lft forever preferred_lft forever
+    inet6 2601:540:67f:34c:216:3eff:fe27:ef15/64 scope global dynamic mngtmpaddr 
+       valid_lft 215413sec preferred_lft 215413sec
+    inet6 fe80::216:3eff:fe27:ef15/64 scope link 
+       valid_lft forever preferred_lft forever
+
+Active_Listening _Ports
+-----------------------
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+udp   UNCONN 0      0            0.0.0.0:68        0.0.0.0:*          
+tcp   LISTEN 0      20         127.0.0.1:25        0.0.0.0:*          
+tcp   LISTEN 0      20             [::1]:25           [::]:*          
+
+FAILED_SERVICES
+---------------
+  UNIT                   LOAD   ACTIVE SUB    DESCRIPTION
+● systemd-binfmt.service loaded failed failed Set Up Additional Binary Formats
+
+LOAD   = Reflects whether the unit definition was properly loaded.
+ACTIVE = The high-level unit activation state, i.e. generalization of SUB.
+SUB    = The low-level unit activation state, values depend on unit type.
+1 loaded units listed.
+
+TOP_CPU_PROCESSES
+-----------------
+top - 12:05:01 up 15:30,  0 user,  load average: 0.14, 0.06, 0.02
+Tasks:  37 total,   1 running,  36 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us, 12.5 sy,  0.0 ni, 87.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   2808.9 total,   2441.4 free,     92.4 used,    275.1 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2716.4 avail Mem 
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 8741 gear5_d+  20   0   11628   5484   3444 R   5.3   0.2   0:00.05 top
+    1 root      20   0  167644  12328   9388 S   0.0   0.4   0:13.01 systemd
+   61 root      20   0   49748  13868  12680 S   0.0   0.5   0:14.49 systemd-j+
+   73 root      20   0   23640   4880   3840 S   0.0   0.2   0:02.89 systemd-u+
+  103 root      20   0    6616   2828   2580 S   0.0   0.1   0:06.50 cron
+  104 message+  20   0    9332   5184   4440 S   0.0   0.2   0:03.38 dbus-daem+
+  106 root      20   0   17052   8048   6972 S   0.0   0.3   0:03.16 systemd-l+
+  117 root      20   0    5748   3720   2892 S   0.0   0.1   0:00.02 dhclient
+  149 root      20   0    5504   2160   2032 S   0.0   0.1   0:00.00 agetty
+  150 gear5_d+  20   0   19716  11548   9064 S   0.0   0.4   0:00.48 systemd
+  160 gear5_d+  20   0  168832   4836   1832 S   0.0   0.2   0:00.00 (sd-pam)
+  402 gear5_d+  20   0   44440  11760   8468 S   0.0   0.4   0:00.11 pipewire
+  417 gear5_d+  20   0  252808  14584  11328 S   0.0   0.5   0:00.34 wireplumb+
+  422 gear5_d+  20   0   26568   8988   7784 S   0.0   0.3   0:00.05 pipewire-+
+  430 gear5_d+  20   0    9012   4916   4452 S   0.0   0.2   0:00.02 dbus-daem+
+  431 gear5_d+  20   0    7724   5548   4536 S   0.0   0.2   0:00.26 ld-linux-+
+  432 gear5_d+  20   0    7724   5548   4536 S   0.0   0.2   0:00.34 ld-linux-+
+  433 gear5_d+  20   0    7300   4604   4100 S   0.0   0.2   0:00.05 ld-linux-+
+  434 rtkit     21   1   22708   3420   3120 S   0.0   0.1   0:05.78 rtkit-dae+
+  445 polkitd   20   0  309044   8612   7060 S   0.0   0.3   0:03.00 polkitd
+  446 gear5_d+  20   0    7300   4588   4088 S   0.0   0.2   0:00.06 ld-linux-+
+  459 Debian-+  20   0   30516  19076   6332 S   0.0   0.7   0:16.50 exim4
+  472 gear5_d+  20   0   46952  23312  16472 S   0.0   0.8   0:00.61 ld-linux-+
+  474 gear5_d+  20   0   46952  23368  16528 S   0.0   0.8   0:00.66 ld-linux-+
+  531 gear5_d+  20   0 1131820  17588  15312 S   0.0   0.6   0:46.60 ld-linux-+
+  532 gear5_d+  20   0    3768   2952   2772 S   0.0   0.1   0:02.73 ld-linux-+
+  551 gear5_d+  20   0    2652   2036   1876 S   0.0   0.1   0:00.29 sftp-serv+
+ 2869 gear5_d+  20   0   18140  10380   9440 S   0.0   0.4   0:00.36 ld-linux-+
+ 2871 gear5_d+  20   0    8376   5420   3728 S   0.0   0.2   0:00.30 bash
+ 2889 gear5_d+  20   0   18136  10564   9616 S   0.0   0.4   0:05.87 ld-linux-+
+ 2891 gear5_d+  20   0    9792   6208   4320 S   0.0   0.2   0:04.40 bash
+ 7839 gear5_d+  20   0   18136  10472   9536 S   0.0   0.4   0:00.21 ld-linux-+
+ 7841 gear5_d+  20   0    8376   5456   3668 S   0.0   0.2   0:00.43 bash
+ 8721 root      20   0    9132   3556   3068 S   0.0   0.1   0:00.03 cron
+ 8722 gear5_d+  20   0    2584   1672   1568 S   0.0   0.1   0:00.01 sh
+ 8723 gear5_d+  20   0    6940   3400   3120 S   0.0   0.1   0:00.03 Debian_Sy+
+ 8726 gear5_d+  20   0    5476   1896   1784 S   0.0   0.1   0:00.01 tee
